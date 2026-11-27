@@ -1,4 +1,4 @@
-# Hey, I'm Neeti!
+# Hey, I'm neeti :)
 
 I'm an undergraduate at **Cornell University**, studying Biometry & Statistics, interested in computational biology, machine learning, and the intersection of technology and healthcare.
 
@@ -41,4 +41,4 @@ The project explores the use of large language models to create medically-verifi
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/neeti-shah-dev)
+[LinkedIn](https://www.linkedin.com/) · [Email](neetishahh@gmail.com)· [GitHub](https://github.com/neeti-shah-dev)
