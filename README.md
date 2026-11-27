@@ -30,7 +30,7 @@ The project explores the use of large language models to create medically-verifi
 
 **Links:**
 
-[GitHub Repository](https://github.com/pearwise/pearwise_deployed)
+[Web Application](https://pearwise.net/) · [GitHub Repository](https://github.com/pearwise/pearwise_deployed)
 
 ## Technical Interests
 
